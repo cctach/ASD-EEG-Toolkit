@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Draft metadata. Confirm authorship and release details before citing this software."
+type: software
+title: ASD-EEG-Toolkit
+authors:
+  - name: "ASD-EEG-Toolkit contributors"
+version: "0.1.0.dev0"
